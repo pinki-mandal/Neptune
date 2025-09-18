@@ -3,6 +3,7 @@
 
 .header-bar {
     background-color: var(--secondary-color);
+    
     box-shadow: 1px 1px 1px var(--gray-500);
     width: 100%;
     z-index: 1;

@@ -63,8 +63,8 @@ const ProductList = () => {
                         <div key={items._id}>
                             <div className="wishlist grid m-tb-16">
                                 <section className="flex justify-center relative">
-                                    <img className="camera-images text-align" src={items.imgURL}
-                                        alt="camera image" />
+                                    <img className="phone-images text-align" src={items.imgURL}
+                                        alt="phone image" />
                                     {
                                         wishList.some(item => item.id === items.id) ? (
                                             <button className="like-btn wishlist-icon setColor">&#10084;</button>
@@ -75,13 +75,13 @@ const ProductList = () => {
                                 </section>
                                 <div className="flex justify-between">
                                     <section>
-                                        <p className="camera-title">{items.title}</p>
+                                        <p className="phone-title">{items.title}</p>
                                         <p className="rating">{items.rating}⭐ 65 Ratings & 472 Reviews</p>
                                         <ul className="features">
                                             <li>{items.mpixel}</li>
                                             <li>{items.zoom}</li>
                                             <li>{items.display_size}</li>
-                                            <li>2 Year Warranty</li>
+                                            <li>3 Year Warranty</li>
                                             <li>{items.stock ? <div>InStock</div> : <div>Out Of Stock</div>}</li>
                                             <li>Brand : {items.brand}</li>
                                         </ul>

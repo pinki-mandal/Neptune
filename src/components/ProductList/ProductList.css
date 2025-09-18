@@ -18,7 +18,7 @@
     margin: 1rem 0;
 }
 
-.camera-images {
+.phone-images {
     height: 10rem;
 }
 
@@ -39,7 +39,7 @@
     color: var(--red-900);
 }
 
-.camera-title {
+.phone-title {
     font-weight: 500;
 }
 

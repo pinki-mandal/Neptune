@@ -5,6 +5,7 @@ import { useProductContext } from "../../contexts/ProductsListContext";
 import { useFeatureContext } from '../../contexts/featuresContext';
 import { useAuthContext } from '../../contexts/AuthContext';
 
+
 const Navigation = () => {
 
     let timer = useRef(null);
@@ -22,17 +23,18 @@ const Navigation = () => {
     }
 
     return (
-        <header className="header-bar flex justify-between fixed">
+        <header className="header-bar flex justify-between fixed ">
             <div className='logo-design flex-column ml-16'>
-                <Link to="/" className="logo ml-16">Neptune</Link>
-                <small className='small-txt m-auto'>Capture The World</small>
+                <Link to="/" className="logo ml-16">Smartify</Link>
             </div>
             <input
                 onChange={(e) => { searchHandler(e.target.value, 2000) }}
                 className="search-bar"
                 type="search"
-                placeholder="Search"
+                placeholder="Search "
+               
             />
+        
             <ul className="login-section flex justify-around align-center relative">
                 {
                     authStatus ?

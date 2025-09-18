@@ -7,43 +7,49 @@ const Footer = () => {
         <footer className="footer-container flex-row justify-around">
             <div>
                 <h5>
-                    ABOUT
+                    Get to Know Us
                 </h5>
                 <ul>
-                    <li><small>About Us</small></li>
-                    <li><small>Neptune Stories</small></li>
+                    <li><small>About Smartify</small></li>
                     <li><small>Careers</small></li>
-                    <li><small>Information</small></li>
+                    <li><small>Press Releases</small></li>
+                    <li><small>Smartify Science</small></li>
                 </ul>
             </div>
             <div>
                 <h5>
-                    HELP
+                    Make Money with Us
                 </h5>
                 <ul>
-                    <li><small>Payments</small></li>
+                    <li><small>Sell on Smartify</small></li>
                     <li><small>Shipping</small></li>
                     <li><small>Cancellation & Return</small></li>
-                    <li><small>Report</small></li>
+                    <li><small>Supply to Smartify</small></li>
                 </ul>
             </div>
             <div>
                 <h5>
-                    CONTACT US:
+                    Connect with Us:
                 </h5>
                 <ul>
-                    <li><small><a href="https://www.linkedin.com/feed/" target="_blank">LinkedIn</a></small></li>
-                    <li><small><a href="https://github.com/manojkumar8400" target="_blank">GitHub</a></small></li>
-                    <li><small><a href="https://twitter.com/home" target="_blank">Twitter</a></small></li>
-                    <li><small><a href="" target="_blank">Instagram</a></small></li>
+                    <li><small><a href="https://www.linkedin.com/in/pinki-mandal-67b108239/" target="_blank">LinkedIn</a></small></li>
+                    <li><small><a href="https://github.com/pinki-mandal" target="_blank">GitHub</a></small></li>
+                    <li><small><a href="https://www.youtube.com/@pinkimandal2998" target="_blank">Youtube</a></small></li>
+                    <li><small><a href="https://www.instagram.com/pinkimandal11/" target="_blank">Instagram</a></small></li>
                 </ul>
             </div>
-            <div className="gaurantee-container">
-                <img className="logo" src="https://thumbs.dreamstime.com/b/original-retro-rubber-stamp-vector-79086470.jpg" />
-                <h4>
-                    100% ORIGINAL
-                </h4>
-                <p className="txt-size">guarantee for all products <br /> at neptune.com</p>
+            <div>
+                <h5>
+                    Let Us Help You
+                </h5>
+                <ul>
+                    <li><small>Your Account</small></li>
+                    <li><small>Return Center</small></li>
+                    <li><small>100% Purchase</small></li>
+                    <li><small>Help</small></li>
+                    
+                    
+                </ul>
             </div>
         </footer>
     )

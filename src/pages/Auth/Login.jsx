@@ -81,8 +81,8 @@ const Login = () => {
                     <button onClick={() => {
                         setError({ isError: false });
                         setLoginDetail({
-                            email: "manojkumar@gmail.com",
-                            password: "manoj@12"
+                            email: "pinkimandal@gmail.com",
+                            password: "pinki@12"
                         })
                     }} className="logout-btn login-btn">Login as a guest</button><br />
                     <Link className="create-account-link block text-align" to="/Signup">Create New Account</Link>

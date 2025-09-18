@@ -13,12 +13,12 @@ const Home = () => {
         <div>
             <section className="home-section">
                 <div className="about-web">
-                    <h2>Welcome To Neptune Camera Gallery</h2>
-                    <p className="img-txt">Here many types of cameras according to your choice</p>
+                    <h2>Welcome To Smartify</h2>
+                    <p className="img-txt">Smart banne ka smart tareeka – naye phone ke saath.</p>
                     <Link to="/all-products"> <button onClick={() => { productDispatch({ type: "CLEAR" }) }} className="shop-btn">Shop now</button> </Link>
                 </div>
             </section>
-            <h1 className="text-align m-32">Available Brands</h1>
+            {/* <h1 className="text-align m-32">Available Brands</h1>
             <section className="new-collection flex-wrap justify-around">
                 {category.map(({ category, image, _id }) => {
                     return (
@@ -30,7 +30,7 @@ const Home = () => {
                         </Link>
                     );
                 })}
-            </section>
+            </section> */}
         </div>
     )
 }

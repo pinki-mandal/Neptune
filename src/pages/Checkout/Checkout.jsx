@@ -59,7 +59,7 @@ export const Checkout = () => {
             key: "rzp_test_SP206ka3zuV4SX",
             currency: "INR",
             amount: totalPrice * 100,
-            name: "Neptune",
+            name: "Smartify",
             description: "Order for products",
             handler: async function (response) {
                 const paymentId = response.razorpay_payment_id;
@@ -76,8 +76,8 @@ export const Checkout = () => {
             },
             prefill: {
                 name: chooseAddress.name,
-                email: "manojkumar@example.com",
-                contact: "9999999999",
+                email: "pinkimandal@gmail.com",
+                contact: "988888888",
             },
         }
 

@@ -10,10 +10,10 @@ export const Logout = () => {
         <main className='logout-main-container'>
             <div className='logout-container'>
                 <section className="logout-avatar-section">
-                    <img src="./assets/avatar.svg" alt="avatar" className='logout-avatar' />
+                    <img src="./assets/girl.logo.webp" alt="avatar" className='logout-avatar' />
                     <section>
-                        <h3>Manoj Kumar</h3>
-                        <p>manojkumar@gmail.com</p>
+                        <h3>Pinki Mandal</h3>
+                        <p>pinkimandal@gmail.com</p>
                     </section>
                 </section>
                 <Link to="/">

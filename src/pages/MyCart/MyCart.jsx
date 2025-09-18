@@ -54,8 +54,8 @@ const MyCart = () => {
                         <div key={items._id}>
                             <section className="wishlist m-tb-16">
                                 <section className="img-section relative">
-                                    <img className="camera-images" src={items.imgURL}
-                                        alt="camera image" />
+                                    <img className="phone-images" src={items.imgURL}
+                                        alt="phone image" />
                                     {
                                         wishList.some(item => item.id === items.id) ? (
                                             <button className="like-btn wishlist-icon setColor">&#10084;</button>
@@ -66,7 +66,7 @@ const MyCart = () => {
                                 </section>
                                 <section className="grid gap-8">
                                     <section>
-                                        <p className="cart-camera-title">{items.title}</p>
+                                        <p className="cart-phone-title">{items.title}</p>
                                         <span>Brand : {items.brand}</span>
                                     </section>
                                     <section className="flex">
